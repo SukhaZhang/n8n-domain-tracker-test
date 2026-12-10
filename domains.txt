@@ -1,0 +1,5 @@
+# Domains monitored by the n8n Domain Health Tracker test run
+# One domain per line, # comments ignored
+github.com
+cloudflare.com
+vercel.com
